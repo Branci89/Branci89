@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#0b0b0d;font-family:Poppins,Arial,sans-serif;color:#fff;overflow:hidden;position:relative}
+.stripe{position:absolute;left:-40px;right:-40px;height:64px;background:repeating-linear-gradient(45deg,#f5c542 0 40px,#0b0b0d 40px 80px);transform:rotate(-3deg)}
+.s1{top:-14px}.s2{bottom:-14px}
+.top{position:absolute;top:80px;width:100%;text-align:center}
+.kicker{font-weight:600;letter-spacing:10px;font-size:26px;color:#f5c542}
+h1{font-family:Anton,Impact,sans-serif;font-size:150px;line-height:.95;letter-spacing:2px;margin-top:8px}
+h1 span{color:#f5c542}
+.sub{font-size:30px;font-weight:600;margin-top:14px;color:#e9e9ee}
+.cat{position:absolute;top:360px;left:50px;width:520px;height:560px}
+.price{position:absolute;top:430px;right:70px;width:420px;text-align:center}
+.tag{background:#f5c542;color:#0b0b0d;border-radius:28px;padding:30px 20px 34px;transform:rotate(3deg);box-shadow:0 0 0 6px #0b0b0d,0 0 0 10px #f5c542}
+.old{font-size:54px;font-weight:600;text-decoration:line-through;text-decoration-thickness:6px;text-decoration-color:#d7263d;opacity:.75}
+.new{font-family:Anton,Impact,sans-serif;font-size:190px;line-height:1}
+.new small{font-size:90px}
+.badge{display:inline-block;background:#d7263d;color:#fff;font-weight:800;font-size:40px;padding:6px 26px;border-radius:999px;margin-top:6px}
+.what{position:absolute;top:935px;width:100%;text-align:center;font-size:34px;line-height:1.3;color:#e9e9ee}
+.what b{color:#f5c542}
+.info{position:absolute;top:1035px;text-align:center;left:70px;right:70px;border:3px solid #f5c542;border-radius:24px;padding:26px 34px;font-size:28px;line-height:1.5}
+.info{font-size:27px;padding:22px 30px}
+.info .when{font-family:Anton,Impact,sans-serif;font-size:50px;color:#f5c542;letter-spacing:1px;line-height:1.1;margin-bottom:8px}
+.sign{position:absolute;bottom:70px;width:100%;text-align:center;font-size:24px;color:#bdbdc6}
+.sign b{color:#fff;font-size:30px}
+</style></head><body>
+<div class="stripe s1"></div>
+<div class="top">
+  <div class="kicker">SOLO PER I CLIENTI DEL CAT SITTING</div>
+  <h1>BLACK <span>CAT</span> FRIDAY</h1>
+  <div class="sub">Un giorno solo. Sette vite di serenità. 🐾</div>
+</div>
+
+<svg class="cat" viewBox="0 0 520 560">
+  <defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe08a"/><stop offset=".7" stop-color="#f5c542"/><stop offset="1" stop-color="#f5c542" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="270" cy="270" r="250" fill="url(#g)"/>
+  <circle cx="270" cy="270" r="200" fill="#f5c542"/>
+  <!-- tail -->
+  <path d="M370 522 C470 528 500 440 462 392 C450 378 436 380 430 392" stroke="#0b0b0d" stroke-width="26" fill="none" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M170 530 C150 430 170 330 230 290 L330 290 C390 330 410 430 390 530 Z" fill="#0b0b0d"/>
+  <!-- head -->
+  <ellipse cx="280" cy="230" rx="105" ry="92" fill="#0b0b0d"/>
+  <path d="M188 200 L196 92 L262 150 Z" fill="#0b0b0d"/>
+  <path d="M372 200 L364 92 L298 150 Z" fill="#0b0b0d"/>
+  <path d="M206 170 L210 118 L246 150 Z" fill="#3a2a10"/>
+  <path d="M354 170 L350 118 L314 150 Z" fill="#3a2a10"/>
+  <!-- eyes -->
+  <ellipse cx="240" cy="228" rx="24" ry="20" fill="#c6ff3d"/>
+  <ellipse cx="320" cy="228" rx="24" ry="20" fill="#c6ff3d"/>
+  <ellipse cx="240" cy="228" rx="5" ry="17" fill="#0b0b0d"/>
+  <ellipse cx="320" cy="228" rx="5" ry="17" fill="#0b0b0d"/>
+  <circle cx="247" cy="220" r="4" fill="#fff"/><circle cx="327" cy="220" r="4" fill="#fff"/>
+  <path d="M272 262 L288 262 L280 272 Z" fill="#ff8fa3"/>
+  <!-- whiskers -->
+  <g stroke="#6b6b75" stroke-width="3" stroke-linecap="round">
+    <path d="M226 270 L150 258"/><path d="M226 280 L152 286"/>
+    <path d="M334 270 L410 258"/><path d="M334 280 L408 286"/>
+  </g>
+  <!-- collar + tag -->
+  <path d="M205 300 Q280 330 355 300" stroke="#d7263d" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="280" cy="340" r="24" fill="#f5c542" stroke="#0b0b0d" stroke-width="3"/>
+  <text x="280" y="348" text-anchor="middle" font-family="Poppins,Arial" font-weight="800" font-size="20" fill="#0b0b0d">%</text>
+  <!-- paws -->
+  <ellipse cx="240" cy="532" rx="36" ry="18" fill="#0b0b0d"/>
+  <ellipse cx="320" cy="532" rx="36" ry="18" fill="#0b0b0d"/>
+</svg>
+
+<div class="price">
+  <div class="tag">
+    <div class="old">75 €</div>
+    <div class="new">59<small>€</small></div>
+    <div class="badge">−21%</div>
+  </div>
+</div>
+<div class="what">Consulenza della <b>relazione felina</b><br>per capire (davvero) il tuo gatto</div>
+
+<div class="info">
+  <div class="when">SOLO VENERDÌ 27 NOVEMBRE 2026</div>
+  Prenota entro mezzanotte del Black Friday<br>e svolgi la consulenza quando vuoi, <b>entro il 30 marzo 2027</b>.
+</div>
+
+<div class="sign">Scrivimi per prenotare · <b>Elisa Nardecchia</b> · Consulente della relazione felina</div>
+<div class="stripe s2"></div>
+</body></html>
